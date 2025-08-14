@@ -1,0 +1,13 @@
+title: "Michel Henry — Research"
+description: "Concise market research and trade notes."
+url: "https://michel-henry-v.github.io"
+permalink: /:categories/:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+highlighter: rouge
+lsi: false
+safe: true
+exclude: [".gitignore", "new.sh", "README.md", "Gemfile", "Gemfile.lock"]
+timezone: Asia/Singapore 
